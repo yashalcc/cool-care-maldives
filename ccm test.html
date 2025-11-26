@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buy AC | Cool Care Maldives</title>
+
+<style>
+html { scroll-behavior: smooth; }
+
+:root {
+    --bg: #eef4f7;
+    --text: #003049;
+    --card: #ffffff;
+    --accent1: #00a8ff;
+    --accent2: #007acc;
+    --nav: #006fa6;
+}
+
+body.dark {
+    --bg: #0f172a;
+    --text: #e2e8f0;
+    --card: #1e293b;
+    --accent1: #38bdf8;
+    --accent2: #0284c7;
+    --nav: #0f172a;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s ease;
+}
+
+header {
+    background: linear-gradient(135deg, var(--accent2), var(--accent1));
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+nav {
+    background: var(--nav);
+    padding: 12px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: white;
+    margin: 0 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: var(--accent2);
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    z-index: 200;
+}
+
+section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    color: var(--accent2);
+}
+
+.product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.product-card {
+    flex: 1 1 calc(33% - 20px);
+    background: var(--card);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.product-card:hover { transform: scale(1.05); }
+
+.product-card img { width: 100%; border-radius: 10px; }
+
+.price {
+    color: var(--accent2);
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.buy-btn {
+    background: linear-gradient(135deg, var(--accent1), var(--accent2));
+    padding: 12px 22px;
+    color: white;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.buy-btn:hover { transform: scale(1.07); }
+
+#searchBox {
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    border: 2px solid var(--accent2);
+    background: var(--card);
+    margin-bottom: 20px;
+    color: var(--text);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--card);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th {
+    background: var(--accent2);
+    color: white;
+    padding: 14px;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #cccccc33;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25d366;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    cursor: pointer;
+    z-index: 200;
+    transition: 0.3s;
+}
+
+.whatsapp-float:hover { transform: scale(1.12); }
+
+footer {
+    background: var(--nav);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+/* Quantity Selector */
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.quantity-selector input {
+    width: 50px;
+    text-align: center;
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #007acc;
+}
+
+.quantity-selector button {
+    background: var(--accent2);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 6px 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.quantity-selector button:hover {
+    background: var(--accent1);
+}
+
+@media(max-width: 768px){
+    .product-card { flex: 1 1 100%; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- THEME SWITCH -->
+<button id="theme-toggle">🌙 Dark Mode</button>
+
+<!-- FLOATING WHATSAPP CHAT -->
+<a class="whatsapp-float" href="https://wa.me/9607788873" target="_blank">💬</a>
+
+<header>
+    <h1>Buy AC – Cool Care Maldives</h1>
+    <p>Order your AC instantly via WhatsApp</p>
+</header>
+
+<nav>
+    <a href="#Buy">Buy AC</a>
+    <a href="#database">Product Database</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- PRODUCT SECTION -->
+<section id="Buy">
+    <h2>Available AC Units</h2>
+
+    <div class="product-grid">
+
+        <!-- 1 -->
+        <div class="product-card">
+            <img src="https://m.media-amazon.com/images/I/41+0A2IGgML._AC_UF1000,1000_QL80_.jpg" alt="Inverter AC 1.5 Ton">
+            <h3>Inverter AC</h3>
+            <p>Standard • 1.5 Ton</p>
+            <p class="price">MVR 7,800</p>
+
+            <!-- Quantity Selector -->
+            <div class="quantity-selector">
+                <button onclick="changeQty(this, -1)">-</button>
+                <input type="number" value="1" min="1">
+                <button onclick="changeQty(this, 1)">+</button>
+            </div>
+
+            <a class="buy-btn" onclick="generateOrderCard(this, 'Inverter AC', 'Standard', '1.5 Ton', 7800)">Buy Now</a>
+        </div>
+
+        <!-- 2 -->
+        <div class="product-card">
+            <img src="https://5.imimg.com/data5/ANDROID/Default/2021/3/LD/ZM/VK/36737324/product-jpeg.jpg" alt="Inverter AC 1 Ton">
+            <h3>Inverter AC</h3>
+            <p>Standard • 1 Ton</p>
+            <p class="price">MVR 6,500</p>
+
+            <!-- Quantity Selector -->
+            <div class="quantity-selector">
+                <button onclick="changeQty(this, -1)">-</button>
+                <input type="number" value="1" min="1">
+                <button onclick="changeQty(this, 1)">+</button>
+            </div>
+
+            <a class="buy-btn" onclick="generateOrderCard(this, 'Inverter AC', 'Standard', '1 Ton', 6500)">Buy Now</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- PRODUCT DATABASE -->
+<section id="database">
+<h2>AC Product Database</h2>
+
+<input id="searchBox" type="text" placeholder="Search AC model, type, or capacity...">
+
+<table id="acTable">
+    <tr>
+        <th>Model</th>
+        <th>Type</th>
+        <th>Capacity</th>
+        <th>Price (MVR)</th>
+    </tr>
+    <tr><td>Inverter</td><td>Standard</td><td>1 Ton</td><td>6500</td></tr>
+    <tr><td>Inverter</td><td>Standard</td><td>1.5 Ton</td><td>7800</td></tr>
+</table>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Need Help?</h2>
+<p style="text-align:center;">📞 +960 778 8873</p>
+<p style="text-align:center;">📍 Malé, Maldives</p>
+</section>
+
+<footer>
+© 2025 Cool Care Maldives • All Rights Reserved
+</footer>
+
+<script>
+/* DARK MODE */
+const toggleBtn = document.getElementById("theme-toggle");
+const body = document.body;
+
+if(localStorage.getItem("theme") === "dark"){
+    body.classList.add("dark");
+    toggleBtn.textContent = "☀️ Light Mode";
+}
+
+toggleBtn.onclick = () => {
+    body.classList.toggle("dark");
+    if(body.classList.contains("dark")){
+        toggleBtn.textContent = "☀️ Light Mode";
+        localStorage.setItem("theme", "dark");
+    } else {
+        toggleBtn.textContent = "🌙 Dark Mode";
+        localStorage.setItem("theme", "light");
+    }
+};
+
+/* SEARCH */
+document.getElementById("searchBox").addEventListener("keyup", function(){
+    const input = this.value.toLowerCase();
+    const rows = document.querySelectorAll("#acTable tr");
+
+    rows.forEach((row, i) => {
+        if(i === 0) return;
+        row.style.display = row.textContent.toLowerCase().includes(input) ? "" : "none";
+    });
+});
+
+/* QUANTITY FUNCTIONS */
+function changeQty(btn, delta) {
+    const input = btn.parentElement.querySelector("input");
+    let val = parseInt(input.value);
+    val += delta;
+    if(val < 1) val = 1;
+    input.value = val;
+}
+
+function generateOrderCard(btn, model, type, capacity, price){
+    const card = btn.parentElement;
+    const qtyInput = card.querySelector(".quantity-selector input");
+    const qty = parseInt(qtyInput.value);
+
+    let total = qty * price;
+
+    let msg =
+`Hello, I want to order:
+
+🧊 Product: ${model}
+⚙️ Type: ${type}
+📦 Capacity: ${capacity}
+🔢 Quantity: ${qty}
+
+💰 Price per Unit: MVR ${price}
+💵 Total Price: MVR ${total}
+
+Please confirm availability.`;
+
+    let url = "https://wa.me/9607788873?text=" + encodeURIComponent(msg);
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
